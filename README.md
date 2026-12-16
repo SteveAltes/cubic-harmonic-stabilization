@@ -39,7 +39,7 @@ Compare the output with [verification.txt](verification.txt). The checker tests 
 
 ## Research process
 
-Steve Altes directed the investigation and requested the sharp-threshold analysis, generalizations, and adversarial review. Perplexity Computer formulated the threshold conjectures, developed the mathematical arguments, wrote the manuscript and checker, and performed the initial self-review. The self-review was not independent.
+Steve Altes and Remy Altes directed the investigation and requested the sharp-threshold analysis, generalizations, and adversarial review. Perplexity Computer formulated the threshold conjectures, developed the mathematical arguments, wrote the manuscript and checker, and performed the initial self-review. The self-review was not independent.
 
 This working paper is open for scrutiny. Neither peer review, formal verification nor priority is claimed. For earlier results on [OEIS A227012](https://oeis.org/A227012), general recurrence proofs and exact finite transitions, see [the discussion of prior work](paper.md#relation-to-existing-work).
 
