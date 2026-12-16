@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite the specific revision of this research package that you used. See README.md for research roles and AI disclosure."
+title: "Exact stabilization thresholds for cubic harmonic blocks"
+authors:
+  - family-names: Altes
+    given-names: Steve
+abstract: "A working paper and exact-arithmetic checker on the last exception to polynomial floor formulas for harmonic means over cubic blocks."
+keywords:
+  - harmonic means
+  - integer sequences
+  - stabilization thresholds
+  - polynomial blocks
