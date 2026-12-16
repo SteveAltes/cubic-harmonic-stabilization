@@ -39,7 +39,7 @@ $$
 More precisely,
 
 $$
- M_n>P \quad(1\le n<N),\qquad P-1<M_n<P \quad(n\ge N). \tag{1}
+ M_n>P \quad(1\le n\lt N),\qquad P-1\lt M_n\lt P \quad(n\ge N). \qquad (1)
 $$
 
 Here $P$ is integral: $4q^3=(2n-1)^3/2$ is a half-integer, $a/4$ is odd and $cq$ is integral. Thus the first inequality rules out every earlier index. It does not say the earlier floor is always exactly $P$.
@@ -48,7 +48,7 @@ Here $P$ is integral: $4q^3=(2n-1)^3/2$ is a half-integer, $a/4$ is odd and $cq$
 
 ## Normalization and the location of the transition
 
-For the five rows of Theorem 1 we can write $g(n)=4tn^3+cn+K$, where $c=0$ and $t\in\{1,3,5,15\}$, or $c=-2$ and $t=1$. In particular $tc=c$. Put
+For the five rows of Theorem 1 we can write $g(n)=4tn^3+cn+K$, where $c=0$ and $t\in\lbrace 1,3,5,15\rbrace$, or $c=-2$ and $t=1$. In particular $tc=c$. Put
 
 $$
  b=(K+\tfrac12)/t,\qquad
@@ -65,14 +65,14 @@ $$
 
 by Cauchy–Schwarz, whereas $\partial_b p=1$. The inequality is strict for these nonconstant blocks.
 
-Set $s=1-5c$, so $s=1$ or $11$. The critical real index in $q$ is $q_*=15b/s$. For the first four rows, $q_*$ is a half-integer since $15/t$ is odd, so $q>q_*$ implies $q\ge q_*+1$. For the fifth row $11q-15b$ is integral, so $q>q_*$ implies $11q\ge15b+1$. In both cases we need only the comparisons
+Set $s=1-5c$, so $s=1$ or $11$. The critical real index in $q$ is $q_{\ast}=15b/s$. For the first four rows, $q_{\ast}$ is a half-integer since $15/t$ is odd, so $q>q_{\ast}$ implies $q\ge q_{\ast}+1$. For the fifth row $11q-15b$ is integral, so $q>q_{\ast}$ implies $11q\ge15b+1$. In both cases we need only the comparisons
 
 $$
  \begin{array}{ll}
  b\ge sq/15 &: H_t>p,\\
- 0<b\le(sq-1)/15 &: p-1/t<H_t<p
+ 0\lt b\le(sq-1)/15 &: p-1/t\lt H_t\lt p
  \quad\text{at the allowed integer parameters.}
- \end{array} \tag{2}
+ \end{array} \qquad (2)
 $$
 
 The spacing argument is essential. There is no assertion that the real root of $H_t-p$ is exactly $b=sq/15$.
@@ -134,7 +134,7 @@ For $c=0$, group each set of $t$ consecutive fine midpoints into a unit cell. Th
 Let $X=Y-A$ for the unit mesh of length $L_0=2R$, and $Z=X^2$. Pairing $X$ with $-X$ gives
 
 $$
- H_1^{-1}=A\,\mathbb E[(A^2-Z)^{-1}].
+ H_1^{-1}=A\thinspace\mathbb E[(A^2-Z)^{-1}].
 $$
 
 Write $v=\mathbb E Z$, $C=\mathbb E[(Z-v)^2]$ and $D=\mathbb E[Z(Z-v)^2]/C$. On the ranges here $C>0$ and $D<A^2$, since $Z$ is nonconstant and strictly below $A^2$. For every real $u$, Cauchy–Schwarz gives
@@ -154,7 +154,7 @@ $$
 Consequently $H_1<A-3q$ follows from the single strict inequality
 
 $$
- C+(v-3qA)(A^2-D)>0. \tag{3}
+ C+(v-3qA)(A^2-D)>0. \qquad (3)
 $$
 
 
@@ -170,7 +170,7 @@ $$
 
 These follow by expanding the finite geometric average $\mathbb E e^{uX}=\sinh(L_0u/2)/(L_0\sinh(u/2))$ through degree six. Thus $C=w-v^2$ and $D=(z-2vw+v^3)/C$.
 
-Substitute $L_0=12q^2+1+c$ and $b=(sq-1)/15$ into (3). Its left side is $2q\,T_c(q)/7875$. To exhibit positivity without root finding, the two exact polynomial identities are
+Substitute $L_0=12q^2+1+c$ and $b=(sq-1)/15$ into (3). Its left side is $2q\thinspace T_c(q)/7875$. To exhibit positivity without root finding, the two exact polynomial identities are
 
 $$
 \begin{aligned}
@@ -195,7 +195,7 @@ For a block of $l$ positive values $y_j$, set $S=\sum_j\lfloor10^6/y_j\rfloor$. 
 
 The first row uses the auxiliary unit mesh at the largest allowed $b$ in (2). In the last two rows the largest actual $K$ in the late range is respectively 0 and 1. Smaller $K$ follow by monotonicity of $H_1-p$. All three products satisfy the stated strict inequality. No late case has $n=1$.
 
-This completes (2). The first integer $n$ with $q>q_*$ is $\lfloor q_*+1/2\rfloor+1$. Substitution gives precisely the five entries of Theorem 1. $\square$
+This completes (2). The first integer $n$ with $q>q_{\ast}$ is $\lfloor q_{\ast}+1/2\rfloor+1$. Substitution gives precisely the five entries of Theorem 1. $\square$
 
 **Horizontal translations.** For any of these five polynomials and any integer $h\ge0$, use $\widetilde g(n)=g(n+h)$. Its block at $n$ is exactly the old block at $n+h$. Thus its permanent formula is $P(n+h)-1$ beginning precisely at $\max(1,N-h)$. This includes nonzero quadratic coefficients but is a reindexing, not a sixth independent family.
 
@@ -229,7 +229,7 @@ $$
 Here $q,c$ are the depressed-cubic coordinates for this section. The fractional part of $P_n$ is periodic with period dividing 4, independently of $K$: its numerator over 8 is $a(2n-1)^3+2B(2n-1)^2+4C(2n-1)+8K+4$. Let $I$ be the set of integer indices with $P_n$ integral. For sufficiently large $K$ the eventual floor is
 
 $$
- f_K(n)=\lfloor P_n\rfloor-\mathbf 1_{\{\Delta>0,\ n\in I\}}.
+ f_K(n)=\lfloor P_n\rfloor-\mathbf 1_{\lbrace \Delta>0,\ n\in I\rbrace}.
 $$
 
 Denote the least $N\ge n_0$ with $m_n=f_K(n)$ for all $n\ge N$ by $N(K)$. The following estimates have constants depending only on the fixed shape and starting convention.
@@ -240,7 +240,7 @@ $$
  N(K)=60\beta/\Delta+O(1).
 $$
 
-Otherwise set $\delta=\min_{1\le j\le4}(1-\{P_j\})$, counting the distance from an integer to the next higher integer as 1. Then
+Otherwise set $\delta=\min_{1\le j\le4}(1-\lbrace P_j\rbrace)$, counting the distance from an integer to the next higher integer as 1. Then
 
 $$
  N(K)=\sqrt{3\beta/(4\delta)}+O(1).
@@ -256,22 +256,22 @@ $$
 Indeed the remainder is at most $\eta^6/(1-\eta^2)$ with $\eta=(L-1)/(2A)$. Inverting gives
 
 $$
- E:=M_n-P_n=\tfrac34 aq-v/A+(v^2-w)/A^3+O(q^{-3}). \tag{4}
+ E:=M_n-P_n=\tfrac34 aq-v/A+(v^2-w)/A^3+O(q^{-3}). \qquad (4)
 $$
 
-This uniformity is critical: a fixed-$K$ expansion alone would not prove either growth law.
+This uniformity is critical: an expansion for fixed $K$ alone would not prove either growth law.
 
 When $u=\beta/q$ is bounded, substitution of $A=aq^3+(c+3a/4+u)q$ in (4) gives
 
 $$
  E=\frac{60u-\Delta}{80q}+O(q^{-3}).
- \tag{5}
+ \qquad (5)
 $$
 
 For clarity, $v=(3a^2/4)q^4+(ac/2+a^2/8)q^2+O(1)$ and $v^2-w=-(9a^4/20)q^8+O(q^6)$. With bounded $r=\beta/q^2$, the same substitution, now with $A=aq^3+rq^2+(c+3a/4)q$, gives
 
 $$
- E=\frac{3r}{4}+\frac{-\Delta/80-3r^2/(4a)}q+O(q^{-2}). \tag{6}
+ E=\frac{3r}{4}+\frac{-\Delta/80-3r^2/(4a)}q+O(q^{-2}). \qquad (6)
 $$
 
 Both remainder bounds are uniform on bounded nonnegative parameter intervals by the finite geometric expansions of the denominators about $a>0$.
