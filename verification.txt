@@ -1,0 +1,11 @@
+PASS  centered moments, 4 derivative identities and rays, 2 sextic certificates
+PASS  general cubic coordinates and both formal coefficient calculations
+PASS  3 small blocks and the 44n^3+2 counterexample
+PASS  477 blocks by direct integer reciprocal sums, K=0,...,4
+PASS  100 additional rational enclosures through K=10^12
+LOCAL  (a,B,C) = (1, 0, 0) K = 1000000 floor(Q) = 2449 last mismatch within window = 2446
+LOCAL  (a,B,C) = (4, 0, 2) K = 1000000 floor(Q) = 866 last mismatch within window = 866
+LOCAL  (a,B,C) = (20, 0, 1) K = 1000000 floor(Q) = 1224 last mismatch within window = 1225
+LOCAL  (a,B,C) = (4, 0, -20) K = 1000000 floor(Q) = 148514 last mismatch within window = 148515
+LOCAL  (a,B,C) = (4, 3, 1) K = 1000000 floor(Q) = 1000 last mismatch within window = 1000
+LOCAL  (a,B,C) = (6, -2, 3) K = 1000000 floor(Q) = 1732 last mismatch within window = 1732
